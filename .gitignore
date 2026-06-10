@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Environnement virtuel
+venv/
+env/
+.env
+.env.*
+
+# Docker
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets — NE JAMAIS POUSSER
+*.pem
+*.key
+id_rsa
+id_ed25519
